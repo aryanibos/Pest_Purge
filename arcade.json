@@ -1,0 +1,34 @@
+{
+	"name": "New project",
+	"version": "1.0.0.0",
+	"description": "",
+	"id": "",
+	"unique-id": "58en9udhjw6",
+	"viewport-width": 854,
+	"viewport-height": 480,
+	"author": "",
+	"email": "",
+	"website": "",
+	"orientations": "landscape",
+	"c2version": "244",
+	"c3version": "r458.2",
+	"ife": true,
+	"used-plugins": [
+		"Sprite",
+		"Mouse",
+		"TiledBg",
+		"Keyboard"
+	],
+	"used-behaviors": [
+		"EightDir",
+		"scrollto",
+		"Timer",
+		"Flash",
+		"Bullet",
+		"solid",
+		"Pathfinding",
+		"custom",
+		"Pin",
+		"Tween"
+	]
+}
